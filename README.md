@@ -83,15 +83,17 @@ python ui/app_pyside.py
 ```
 rip_sim/
   core/
-    models.py         # 路由/链路/RIP 数据模型
-    rip_engine.py     # RIP 逻辑：DV 更新、Split/Poison、超时/GC、事件记录
-    simulator.py      # tick 驱动 & 周期/触发更新调度
-    topology.py       # 拓扑加载与示例
-    exporter.py       # 路由表/事件日志导出
+    models.py             # 路由/链路/RIP 数据模型
+    rip_engine.py         # RIP 逻辑：DV 更新、Split/Poison、超时/GC、事件记录
+    simulator.py          # tick 驱动 & 周期/触发更新调度
+    topology.py           # 拓扑加载与示例
+    exporter.py           # 路由表/事件日志导出
   ui/
-    app_pyside.py     # 主程序：PySide6 中文界面
-    palette.py        # 统一配色与字体
-    widgets/          # 拓扑视图、控制面板、表格模型、时间轴
-  assets/router.png   # 路由器图标（可更换）
-  data/sample_topology.json
+    app_pyside.py         # 主程序：PySide6 中文界面
+    palette.py            # 统一配色与字体
+    widgets/              # 拓扑视图、控制面板、表格模型、时间轴
+  assets/router.png       # 路由器图标（可更换）
+  data/
+    original_sample.json  # 初始化路由拓扑
+    sample_10.json        # 10路由拓扑
 ```

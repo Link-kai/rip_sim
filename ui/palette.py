@@ -1,0 +1,18 @@
+COLOR_PRIMARY = "#2563EB"
+COLOR_ACCENT = "#10B981"
+COLOR_WARN = "#F59E0B"
+COLOR_DANGER = "#EF4444"
+COLOR_BG = "#0B1220"
+FONT_FAMILY = "Microsoft YaHei, SimHei, Arial"
+
+ROUTER_ICON_PATH = "assets/router.png"
+
+__all__ = [
+    "COLOR_PRIMARY",
+    "COLOR_ACCENT",
+    "COLOR_WARN",
+    "COLOR_DANGER",
+    "COLOR_BG",
+    "FONT_FAMILY",
+    "ROUTER_ICON_PATH",
+]

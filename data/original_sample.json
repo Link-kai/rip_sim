@@ -1,0 +1,13 @@
+{
+  "routers": ["A", "B", "C", "D", "E", "F"],
+  "links": [
+    { "u": "A", "v": "B", "cost": 2, "enabled": true },
+    { "u": "A", "v": "C", "cost": 5, "enabled": true },
+    { "u": "B", "v": "C", "cost": 1, "enabled": true },
+    { "u": "B", "v": "D", "cost": 3, "enabled": true },
+    { "u": "C", "v": "E", "cost": 2, "enabled": true },
+    { "u": "D", "v": "E", "cost": 4, "enabled": true },
+    { "u": "D", "v": "F", "cost": 2, "enabled": true },
+    { "u": "E", "v": "F", "cost": 1, "enabled": true }
+  ]
+}
